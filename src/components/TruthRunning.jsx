@@ -133,6 +133,7 @@ const TruthRunning = () => {
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-start py-6 bg-gradient-to-b from-gray-900 to-gray-800 text-white px-4 relative overflow-hidden">
+      <h1 className="text-xl">Single Player Mode</h1>
       {/* Score and Time */}
       <div className="w-full max-w-md flex justify-between items-center px-4 sm:px-6 md:px-8 text-yellow-300 font-bold text-lg mb-3">
         <span>⏱️ Time: {timePassed}s</span>

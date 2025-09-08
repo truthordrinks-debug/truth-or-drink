@@ -1,27 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
-    <loc>https://truthordrink.pro/truth-or-drink-offline</loc>
+    <loc>https://www.truthordrink.pro/truth-or-drink-online</loc>
   </url>
+
   <url>
-    <loc>https://truthordrink.pro/online-truth-or-drink</loc>
+    <loc>https://www.truthordrink.pro/truth-or-drink-offline</loc>
   </url>
+
   <url>
-    <loc>https://truthordrink.pro/truth-or-drink-online</loc>
+    <loc>https://www.truthordrink.pro/truth-or-drink-card-game</loc>
   </url>
+
   <url>
-    <loc>https://truthordrink.pro/ultimate-truth-and-drink</loc>
+    <loc>https://www.truthordrink.pro/extreme-truth-or-drink-questions</loc>
   </url>
+
   <url>
-    <loc>https://truthordrink.pro/truth-or-drink-spicy-questions</loc>
+    <loc>https://www.truthordrink.pro/truth-or-drink-spicy-questions</loc>
   </url>
+
   <url>
-    <loc>https://truthordrink.pro/truth-or-drink-questions-for-couples</loc>
+    <loc>https://www.truthordrink.pro/truth-or-drink-questions-for-couples</loc>
   </url>
+
   <url>
-    <loc>https://truthordrink.pro/truth-or-drink-card-game</loc>
+    <loc>https://www.truthordrink.pro/drinking-game-online</loc>
   </url>
+
   <url>
-    <loc>https://truthordrink.pro/extreme-truth-or-drink-questions</loc>
+    <loc>https://www.truthordrink.pro/truth-or-drink-adults</loc>
   </url>
+
+  <url>
+    <loc>https://www.truthordrink.pro/truth-or-drink-single-player-mode</loc>
+  </url>
+
+  <url>
+    <loc>https://www.truthordrink.pro/truth-or-drink-scary-mommy</loc>
+  </url>
+
+  <url>
+    <loc>https://www.truthordrink.pro/do-or-drink-play-now</loc>
+  </url>
+
+  <url>
+    <loc>https://www.truthordrink.pro/custom</loc>
+  </url>
+
 </urlset>

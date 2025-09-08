@@ -39,7 +39,7 @@ const blogs = [
 
 function HomeBlogs() {
   return (
-    <section className="px-6 py-12 bg-white">
+    <section className="px-2 sm:px-2 md:px-4 lg:px-40 py-12 bg-white">
       <h2 className="text-3xl font-bold text-center mb-10 text-black">
         Latest Articles
       </h2>

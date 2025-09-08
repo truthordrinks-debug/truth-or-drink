@@ -740,7 +740,7 @@ const loadQuestion = () => {
   return (
     <>
       <Helmet>
-        <title>Truth or Drink - Quiz Challenge with Friends</title>
+        <title>Adult Drinking Games</title>
         <meta
           name="description"
           content="Play Truth or Drink Offline with friends. Choose a mode of truth or drink, spin the wheel, and enjoy fun challenges!"
@@ -856,7 +856,7 @@ const loadQuestion = () => {
             className="bg-black/60 backdrop-blur-lg rounded-3xl p-8 md:p-12 w-full max-w-lg lg:max-w-2xl border border-white/20 shadow-xl"
           >
             <h2 className="text-3xl md:text-4xl font-extrabold mb-4 text-center bg-clip-text text-transparent bg-gradient-to-r from-pink-400 to-purple-400">
-              Truth or Drink Quiz Challenge
+             Adult Drinking Game
             </h2>
             <p className="text-sm text-center text-gray-300 mb-6">
               Add{" "}

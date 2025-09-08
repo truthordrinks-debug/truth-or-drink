@@ -289,7 +289,7 @@ useEffect(() => {
           transition={{ delay: 0.2, duration: 0.5 }}
           className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-6 text-center drop-shadow-lg"
         >
-          Truth or Drink
+          Drinking Game Online
         </motion.h1>
         <p className="mb-2">Choose Your Name</p>
         <motion.div

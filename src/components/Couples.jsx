@@ -136,7 +136,7 @@ export default function Couples() {
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 px-4 text-white text-center">
       <h1 className="text-4xl md:text-5xl font-extrabold mb-6 drop-shadow-lg animate-fadeIn">
-        Truth or Drink – Couples Edition
+        Truth or Drink For Couples
       </h1>
 
       <div className="bg-white/20 backdrop-blur-md p-8 rounded-3xl max-w-xl w-full shadow-2xl border border-white/30 transition-all duration-300">

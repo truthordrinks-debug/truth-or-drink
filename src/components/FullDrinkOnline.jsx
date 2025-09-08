@@ -240,20 +240,23 @@ useEffect(() => {
         </button>
 
         <p className="text-gray-700 font-medium mb-2">
-          👥 Players:
-          {room?.username?.map((user, i) => (
-            <span
-              key={i}
-              className={`mx-1 px-2 py-1 rounded-full text-sm font-semibold ${
-                user === currentUser
-                  ? "bg-blue-200 text-blue-900"
-                  : "bg-gray-200 text-gray-700"
-              }`}
-            >
-              {user}
-            </span>
-          ))}
-        </p>
+  👥 Players:
+  <div className="flex flex-wrap gap-2 mt-2">
+    {room?.username?.map((user, i) => (
+      <span
+        key={i}
+        className={`px-2 py-1 rounded-full text-sm font-semibold ${
+          user === currentUser
+            ? "bg-blue-200 text-blue-900"
+            : "bg-gray-200 text-gray-700"
+        }`}
+      >
+        {user}
+      </span>
+    ))}
+  </div>
+</p>
+
 
         <p className="text-blue-600 font-semibold mb-4">
           🧍 You are: <span className="underline">{myusername}</span>

@@ -1,23 +1,27 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { FaGithub, FaTwitter } from "react-icons/fa";
+import { FaFacebook, FaInstagram, FaGithub } from "react-icons/fa";
 
 const dropdownLinks = [
-  { name: "About Us", path: "/about" },
+  { name: "About Us", path: "/about-us" },
   { name: "Terms and Conditions", path: "/terms-and-conditions" },
   { name: "Disclaimer", path: "/disclaimer" },
-  { name: "Contact Us", path: "/contact" },
+  { name: "Contact Us", path: "/contact-us" },
   { name: "Cookie Policy", path: "/cookie-policy" },
   { name: "Privacy Policy", path: "/privacy-policy" },
 ];
 
 const Footer = () => {
   return (
-    <footer className="bg-[#0f0f0f] text-white py-8 shadow-inner">
+    <footer className="bg-[#0f0f0f] text-white py-8 shadow-inner pb-28">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row justify-between items-center gap-6">
         {/* Branding */}
         <div className="text-2xl font-bold tracking-wide drop-shadow-md">
-          <Link aria-label="Go to Home" to="/" className="flex items-center gap-2">
+          <Link
+            aria-label="Go to Home"
+            to="/"
+            className="flex items-center gap-2"
+          >
             <img
               src="/icon.jpg"
               alt="Logo"
@@ -43,22 +47,31 @@ const Footer = () => {
         {/* Social Links */}
         <div className="flex gap-4 text-xl">
           <a
+            aria-label="Instagram"
+            href="https://www.instagram.com/truthordrinkpro/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-pink-500 hover:text-pink-600 transition duration-300"
+          >
+            <FaInstagram />
+          </a>
+                    <a
+            aria-label="Facebook"
+            href="https://www.facebook.com/share/1A2y5gGukp/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-500 hover:text-blue-600 transition duration-300"
+          >
+            <FaFacebook />
+          </a>
+           <a
             aria-label="GitHub"
             href="https://github.com/Abdullah7838"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-black transition duration-300"
+            className="text-gray-300 hover:text-gray-100 transition duration-300"
           >
             <FaGithub />
-          </a>
-          <a
-            aria-label="Twitter"
-            href="https://twitter.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-black transition duration-300"
-          >
-            <FaTwitter />
           </a>
         </div>
       </div>

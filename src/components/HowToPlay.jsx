@@ -59,14 +59,14 @@ const stepss = [
 
 const HowToPlay = () => {
   return (
-    <div className="min-h-screen bg-white px-6 md:px-16">
+    <div className="min-h-screen bg-white pt-12 px-6 md:px-44">
       <motion.h1
         initial={{ opacity: 0, y: -30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
-        className="text-4xl md:text-5xl font-extrabold text-center text-black mb-10"
+        className="text-4xl md:text-5xl font-extrabold bg-amber-300 p-4 rounded-full text-center text-black mb-10"
       >
-        How to Play 🍻 Truth or Drink
+        How to Play Truth or Drink
       </motion.h1>
 
       <div className="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">

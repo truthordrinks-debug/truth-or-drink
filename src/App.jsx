@@ -3,6 +3,7 @@ import { Component } from 'react';
 import { useLocation } from "react-router-dom";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 const Home = lazy(() => import("./components/Home"));
+const SocialShare  = lazy(() => import("./components/SocialShare"));
 import LoadingScreen from './components/LoadingScreen'
 const Navbar = lazy(() => import("./components/Navbar"));
 const Footer = lazy(() => import("./components/Footer"));
@@ -19,6 +20,10 @@ const Spicy = lazy(() => import('./components/Spicy'));
 const Couples = lazy(() => import('./components/Couples'));
 const Cards = lazy(() => import('./components/Cards'));
 const Extreme = lazy(() => import('./components/Extreme'));
+const CustomTruth  = lazy(() => import("./components/CustomTruth"));
+const DoOrDrink  = lazy(() => import("./components/DoOrDrink"));
+const FakeRooms  = lazy(() => import("./components/FakeRooms"));
+const FakeFullDrinkOnline  = lazy(() => import("./components/FakeFullDrinkOnline"));
 
 //Community
 const Main = lazy(() => import('./community/Main'));
@@ -112,6 +117,7 @@ render() {
       <Suspense fallback={<LoadingScreen />}>
       <BuyMeACoffee/>
       <ScrollToTop />
+      <SocialShare/>
       {/* <Navbar /> */}
       <NavbarWrapper logout={this.logout} />
       <Subscriber />
@@ -131,6 +137,8 @@ render() {
           <Route path="/about-us" element={<About />} />
           <Route path="/blogs" element={<Blogs />} />
           <Route path="/truth-or-drink-scary-mommy" element={<Ultimate />} />
+          <Route path="/custom" element={<CustomTruth />} />
+          <Route path="/do-or-drink-play-now" element={<DoOrDrink />} />
           <Route path="/disclaimer" element={<Disclaimer />} />
           <Route path="/truth-or-drink-offline" element={<OfflineDrink />} />
           <Route
@@ -158,11 +166,24 @@ render() {
                 myusername={this.state.myusername}
               />
             }
-          />
-          <Route
+            />
+            <Route
             path="/drooms/:roomId/dgame"
             element={<FullDrinkOnline myusername={this.state.myusername} />}
           />
+            {/* Fake room join screen */}
+           <Route
+             path="online/686ba9c1f2db5b79190ab222/:roomName"
+             element={<FakeRooms myusername={this.state.myusername} />}
+           />
+
+           {/* Fake room game screen */}
+            <Route
+             path="online/686ba9c1f2db5b79190ab222/:roomName/:username"
+             element={<FakeFullDrinkOnline myusername={this.state.myusername} />}
+           />
+
+
           <Route path="/spin" element={<SpinnerAlready />} />
           <Route
             path="/ultimate-truth-and-drink"

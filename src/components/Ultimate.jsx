@@ -41,7 +41,7 @@ function Ultimate() {
           className="z-10 p-10 bg-black/80 rounded-2xl shadow-2xl border border-red-700 max-w-xl w-full"
         >
           <h1 className="text-4xl md:text-5xl font-extrabold text-red-600 mb-4 tracking-wide animate-pulse">
-            Welcome to the Ultimate Challenge
+          Truth or Drink Scary Mommy
           </h1>
           <p className="text-lg text-gray-300 mb-8">
             Choose your fate... but beware. Once you enter, there's no turning
