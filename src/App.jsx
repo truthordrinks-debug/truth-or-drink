@@ -24,6 +24,7 @@ const CustomTruth  = lazy(() => import("./components/CustomTruth"));
 const DoOrDrink  = lazy(() => import("./components/DoOrDrink"));
 const FakeRooms  = lazy(() => import("./components/FakeRooms"));
 const FakeFullDrinkOnline  = lazy(() => import("./components/FakeFullDrinkOnline"));
+const DoOrDrinkPopup = lazy(() => import("./components/DoOrDrinkPopup"));
 
 //Community
 const Main = lazy(() => import('./community/Main'));
@@ -118,6 +119,7 @@ render() {
       <BuyMeACoffee/>
       <ScrollToTop />
       <SocialShare/>
+      <DoOrDrinkPopup/>
       {/* <Navbar /> */}
       <NavbarWrapper logout={this.logout} />
       <Subscriber />

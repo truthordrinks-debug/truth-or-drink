@@ -158,7 +158,7 @@ function Home({ setMainUsername }) {
       <main className="min-h-screen bg-indigo-600 flex flex-col items-center text-white">
         <div className="w-full max-w-7xl flex flex-col sm:flex-row sm:gap-8 sm:items-start">
           {/* Sidebar */}
-          <div className="hidden sm:block sm:w-80 sm:flex-shrink-0 sm:mt-16 space-y-4">
+        <div className="hidden lg:block lg:w-80 lg:flex-shrink-0 lg:mt-16 space-y-4">
             <div className="bg-white/5 border border-white/10 rounded-2xl p-4 text-left">
               <h2 className="text-lg font-semibold mb-2">
                 Join Our Community of Truth or Drink
@@ -220,7 +220,7 @@ function Home({ setMainUsername }) {
             </p>
 
             {/* Buttons */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto mt-4 px-4">
+            <div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-6 max-w-2xl mx-auto mt-4 px-4">
               {buttons.map(({ to, label, badge, special, hover }) => (
                 <Link key={to} to={to}>
                   <div className="relative w-full flex justify-center">

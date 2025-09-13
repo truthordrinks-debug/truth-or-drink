@@ -44,7 +44,7 @@ const Navbar = () => {
           />
         </Link>
         {/* Mobile menu button */}
-        <div className="md:hidden">
+        <div className="lg:hidden">
           <button
             aria-label="Toggle Menu"
             onClick={() => setMenuOpen(!menuOpen)}
@@ -54,7 +54,7 @@ const Navbar = () => {
           </button>
         </div>
         {/* Desktop Nav */}
-        <div className="hidden md:flex space-x-6 text-lg font-semibold items-center">
+        <div className="hidden lg:flex space-x-6 text-lg font-semibold items-center ml-4">
           {navLinks.map((link) => {
             const isActive = pathname === link.path;
             return (
