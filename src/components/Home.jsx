@@ -1,7 +1,8 @@
 import React, { useEffect, useState, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-
+import AdComponent1 from '../AdsComponents/AdComponent1';
+import AdComponent2 from '../AdsComponents/AdComponent2';
 // Lazy loaded components
 const SpinnerAlready = lazy(() => import("./SpinnerAlready"));
 const HowToPlay = lazy(() => import("./HowToPlay"));
@@ -214,6 +215,7 @@ function Home({ setMainUsername }) {
             <h1 className="text-4xl sm:text-5xl font-extrabold mb-4">
               Truth or Drink
             </h1>
+            {/* <AdComponent1/> */}
             <p className="text-lg sm:text-xl text-white/90 mb-8">
               Pick a game mode below and invite your friends — online or
               offline!
@@ -306,6 +308,9 @@ function Home({ setMainUsername }) {
           </section>
         </div>
 
+        <div className="w-full max-w-4xl my-8 flex justify-center">
+          {/* <AdComponent2 key="unique-ad-2" /> */}
+        </div>
         {/* Spinner */}
         <Suspense
           fallback={

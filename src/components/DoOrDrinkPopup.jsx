@@ -19,9 +19,13 @@ export default function DoOrDrinkPopup() {
   const closePopup = () => {
     setShow(false);
     localStorage.setItem("doOrDrinkPopupClose", "true");
-    navigate('/do-or-drink-play-now')
-
   };
+
+  const TryNow =()=>{
+    setShow(false);
+    localStorage.setItem("doOrDrinkPopupClose", "true");
+    navigate('/do-or-drink-play-now');
+  }
 
 
   return (
@@ -65,7 +69,7 @@ export default function DoOrDrinkPopup() {
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
               className="px-8 py-4 rounded-2xl bg-yellow-400 text-black font-bold shadow-xl text-lg md:text-xl w-full sm:w-auto"
-              onClick={closePopup}
+              onClick={TryNow}
             >
               Try Now
             </motion.button>
